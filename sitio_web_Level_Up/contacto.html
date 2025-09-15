@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script defer src="js/validaciones.js"></script>
+</head>
+<body>
+<header class="container">
+  <div><a href="index.html">LEVEL-UP GAMER</a></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="productos.html">Productos</a>
+    <a href="registro.html">Registro</a>
+    <a href="login.html">Login</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+<main class="container">
+
+  <h1>Contacto</h1>
+  <form id="form-contacto" novalidate>
+    <label>Nombre
+      <input type="text" id="c-nombre" maxlength="100" required>
+      <small class="error" id="err-c-nombre"></small>
+    </label>
+    <label>Correo
+      <input type="email" id="c-correo" maxlength="100">
+      <small class="error" id="err-c-correo"></small>
+    </label>
+    <label>Comentario (máx. 500)
+      <textarea id="c-comentario" maxlength="500" required></textarea>
+      <small class="error" id="err-c-comentario"></small>
+    </label>
+    <button class="btn" type="submit">Enviar</button>
+  </form>
+</main>
+<footer><p>© 2025 Level-Up Gamer</p></footer>
+</body>
+</html>

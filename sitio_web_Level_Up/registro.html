@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script defer src="js/validaciones.js"></script>
+</head>
+<body>
+<header class="container">
+  <div><a href="index.html">LEVEL-UP GAMER</a></div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="productos.html">Productos</a>
+    <a href="registro.html">Registro</a>
+    <a href="login.html">Login</a>
+    <a href="contacto.html">Contacto</a>
+    <a href="blogs.html">Blogs</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="admin.html">Admin</a>
+  </nav>
+</header>
+<main class="container">
+
+  <h1>Registro</h1>
+  <form id="form-registro" novalidate class="grid-2">
+    <label>RUN (sin puntos ni guion)
+      <input type="text" id="run" minlength="7" maxlength="9" required placeholder="19011022K">
+      <small class="error" id="err-run"></small>
+    </label>
+    <label>Tipo de Usuario
+      <select id="tipoUsuario" required>
+        <option value="">Seleccione…</option>
+        <option>Administrador</option>
+        <option>Vendedor</option>
+        <option>Cliente</option>
+      </select>
+    </label>
+    <label>Nombre
+      <input type="text" id="nombre" maxlength="50" required>
+      <small class="error" id="err-nombre"></small>
+    </label>
+    <label>Apellidos
+      <input type="text" id="apellidos" maxlength="100" required>
+      <small class="error" id="err-apellidos"></small>
+    </label>
+    <label>Correo
+      <input type="email" id="correo" maxlength="100" required placeholder="usuario@duoc.cl">
+      <small class="error" id="err-correo"></small>
+    </label>
+    <label>Región
+      <select id="region" required></select>
+      <small class="error" id="err-region"></small>
+    </label>
+    <label>Comuna
+      <select id="comuna" required></select>
+      <small class="error" id="err-comuna"></small>
+    </label>
+    <label class="grid-2" style="grid-column:1/-1">Dirección
+      <input type="text" id="direccion" maxlength="300" required>
+      <small class="error" id="err-direccion"></small>
+    </label>
+    <button class="btn" type="submit">Crear cuenta</button>
+  </form>
+</main>
+<footer><p>© 2025 Level-Up Gamer</p></footer>
+</body>
+</html>
